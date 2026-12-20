@@ -15,7 +15,7 @@ a **local Ollama model as an automatic fallback**.
 ## ▶️ View the Project
 
 - **Application demo:** [`employee-knowledge-assistant-demo.mp4`](employee-knowledge-assistant-demo.mp4)
-- **Downloadable project ZIP:** [`employee-knowledge-assistant.zip`](../../releases/latest/download/employee-knowledge-assistant.zip)
+- **Downloadable project ZIP:** [`employee-knowledge-assistant.zip`](https://github.com/shyamdafale/employee-knowledge-assistant/releases/latest/download/employee-knowledge-assistant.zip)
 - **GitHub repository:** <https://github.com/shyamdafale/employee-knowledge-assistant>
 
 ### Demo
