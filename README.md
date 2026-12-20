@@ -14,12 +14,12 @@ a **local Ollama model as an automatic fallback**.
 
 ## ▶️ View the Project
 
-- **Live localhost demo:** [`Employee_Knowledge_Assistant_Actual_Localhost_Demo.mp4`](Employee_Knowledge_Assistant_Actual_Localhost_Demo.mp4)
+- **Live localhost demo:** [`Employee_Knowledge_Assistant_Live_Demo.mp4`](Employee_Knowledge_Assistant_Live_Demo.mp4)
 - **Project presentation:** [`Employee_Knowledge_Assistant_Presentation.pptx`](Employee_Knowledge_Assistant_Presentation.pptx)
 
 ### Demo
 
-[![Watch the actual live localhost demo](https://img.shields.io/badge/Watch-Actual%20Localhost%20Demo-69C9FF?style=for-the-badge)](Employee_Knowledge_Assistant_Actual_Localhost_Demo.mp4)
+[![Watch the actual live localhost demo](https://img.shields.io/badge/Watch-Actual%20Localhost%20Demo-69C9FF?style=for-the-badge)](Employee_Knowledge_Assistant_Live_Demo.mp4)
 
 ## ⚡ Quick start: one file, everything automatic
 
@@ -457,7 +457,7 @@ the "not found" gate, citations, memory and follow-up rewriting, and the Claude 
 
 ## 🎬 Application Demo Video
 
-The repository contains the actual live browser recording: `Employee_Knowledge_Assistant_Actual_Localhost_Demo.mp4`.
+The repository contains the actual live browser recording: `Employee_Knowledge_Assistant_Live_Demo.mp4`.
 
 ## 🎓 Capstone Project Author
 
