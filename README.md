@@ -446,6 +446,10 @@ the "not found" gate, citations, memory and follow-up rewriting, and the Claude 
 
 ---
 
+## 🎬 Application Demo Video
+
+A complete functionality overview is included in `employee-knowledge-assistant-demo.mp4`.
+
 ## 🎓 Capstone Project Author
 
 This application was wholly created by **Shyam Dafale** as a capstone project for the **IIT Patna × USDC GenAI Development Program**.
