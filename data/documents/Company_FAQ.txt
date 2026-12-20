@@ -1,0 +1,25 @@
+Nimbus Technologies - Frequently Asked Questions
+
+Q: Where can I see my leave balance?
+A: Your leave balance is shown on the Leave dashboard in NimbusHR. Balances are updated daily.
+
+Q: Who do I contact for payroll questions?
+A: Email payroll@nimbus-tech.example. Payroll queries are answered within 2 business days.
+
+Q: How do I get an employment verification letter?
+A: Request it from the Letters section in NimbusHR. Letters are issued within 3 business days.
+
+Q: Is there a shuttle service to the Pune office?
+A: Yes. Company shuttles run from Hinjewadi Phase 1 and Kharadi every 30 minutes between 8:00 and 10:30, and between 17:00 and 20:00.
+
+Q: Can I work from another city for a few weeks?
+A: Temporary work from another city in India for up to 4 weeks per year is allowed with manager approval. Working from outside India requires approval from HR and Legal because of tax and visa rules.
+
+Q: When are the office cafeterias open?
+A: Cafeterias are open from 8:00 to 20:00 on working days.
+
+Q: How do I book a meeting room?
+A: Meeting rooms are booked through the Rooms tab in Outlook.
+
+Q: What is the office address in Pune?
+A: Nimbus Technologies, Tower B, 5th Floor, Fictional Tech Park, Hinjewadi Phase 1, Pune 411057.

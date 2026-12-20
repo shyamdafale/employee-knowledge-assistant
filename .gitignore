@@ -1,0 +1,26 @@
+# Secrets - never commit
+.env
+
+# Generated at runtime
+vector_db/
+logs/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Launcher state
+.setup_state.json
+
+# Temporary test files
+ollama_*_test.json
+

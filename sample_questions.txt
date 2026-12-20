@@ -1,0 +1,7 @@
+# One conversation; follow-ups rely on memory. Lines starting with # are ignored.
+How many days of annual leave do I get?
+What about carry-forward?
+How do I reset my VPN password?
+What is the hotel limit when I travel to Mumbai?
+Can I accept a gift from a vendor?
+What is the company's policy on cryptocurrency trading bonuses?

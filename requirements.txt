@@ -1,0 +1,19 @@
+# --- LLMs ---
+anthropic>=2.20            # Claude (primary LLM) - official Anthropic SDK
+langchain-ollama>=1.0      # Ollama (local fallback LLM / optional embeddings)
+
+# --- RAG building blocks ---
+langchain-core>=1.0
+langchain-text-splitters>=1.0
+langchain-chroma>=1.0      # ChromaDB vector store (local, persisted on disk)
+langchain-huggingface>=1.0 # local sentence-transformers embeddings
+sentence-transformers>=3.0 # embeddings + cross-encoder reranker (runs on CPU)
+rank-bm25>=0.2.2           # keyword (BM25) search
+
+# --- Document parsing ---
+pypdf>=5.0
+python-docx>=1.1
+
+# --- App / config ---
+streamlit>=1.50
+python-dotenv>=1.0
