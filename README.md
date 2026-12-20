@@ -12,6 +12,16 @@ a **local Ollama model as an automatic fallback**.
 
 ---
 
+## ▶️ View the Project
+
+- **Application demo:** [`employee-knowledge-assistant-demo.mp4`](employee-knowledge-assistant-demo.mp4)
+- **Downloadable project ZIP:** [`employee-knowledge-assistant.zip`](../../releases/latest/download/employee-knowledge-assistant.zip)
+- **GitHub repository:** <https://github.com/shyamdafale/employee-knowledge-assistant>
+
+### Demo
+
+[![Watch the Employee Knowledge Assistant demo](https://img.shields.io/badge/Watch-Demo%20Video-69C9FF?style=for-the-badge)](employee-knowledge-assistant-demo.mp4)
+
 ## ⚡ Quick start: one file, everything automatic
 
 | OS | What to do |
