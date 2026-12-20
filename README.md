@@ -14,13 +14,12 @@ a **local Ollama model as an automatic fallback**.
 
 ## ▶️ View the Project
 
-- **Application demo:** [`employee-knowledge-assistant-demo.mp4`](employee-knowledge-assistant-demo.mp4)
-- **Downloadable project ZIP:** [`employee-knowledge-assistant.zip`](https://github.com/shyamdafale/employee-knowledge-assistant/releases/latest/download/employee-knowledge-assistant.zip)
-- **GitHub repository:** <https://github.com/shyamdafale/employee-knowledge-assistant>
+- **Live localhost demo:** [`Employee_Knowledge_Assistant_Actual_Localhost_Demo.mp4`](Employee_Knowledge_Assistant_Actual_Localhost_Demo.mp4)
+- **Project presentation:** [`Employee_Knowledge_Assistant_Presentation.pptx`](Employee_Knowledge_Assistant_Presentation.pptx)
 
 ### Demo
 
-[![Watch the Employee Knowledge Assistant demo](https://img.shields.io/badge/Watch-Demo%20Video-69C9FF?style=for-the-badge)](employee-knowledge-assistant-demo.mp4)
+[![Watch the actual live localhost demo](https://img.shields.io/badge/Watch-Actual%20Localhost%20Demo-69C9FF?style=for-the-badge)](Employee_Knowledge_Assistant_Actual_Localhost_Demo.mp4)
 
 ## ⚡ Quick start: one file, everything automatic
 
@@ -458,7 +457,7 @@ the "not found" gate, citations, memory and follow-up rewriting, and the Claude 
 
 ## 🎬 Application Demo Video
 
-A complete functionality overview is included in `employee-knowledge-assistant-demo.mp4`.
+The repository contains the actual live browser recording: `Employee_Knowledge_Assistant_Actual_Localhost_Demo.mp4`.
 
 ## 🎓 Capstone Project Author
 
